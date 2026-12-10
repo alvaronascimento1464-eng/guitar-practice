@@ -1,0 +1,1 @@
+(function(){let e=null,t=self.postMessage.bind(self);self.onmessage=n=>{e!==null&&clearInterval(e),e=null,n.data.type===`start`&&(e=setInterval(()=>t(`tick`),n.data.interval??25))}})();
